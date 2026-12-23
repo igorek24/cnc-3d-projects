@@ -20,7 +20,7 @@ Millimetres first, inches in brackets. Steps marked **BY HAND** or **MACHINE** b
 
 **You'll need:** tape measure, calipers, scrap MDF
 
-1. Measure your T-track: width (A), height (B) and slot opening (C).
+1. Measure your T-track [[#1]](https://link.amazon/B04QSCMSQ): width (A), height (B) and slot opening (C).
 2. Measure your MDF thickness (D) and the exact length of your tracks. Check that nothing sits on top of the rear crossbeam (E): the new base rests on it.
 3. In gSender's console type $$ and write down $130 and $131 (X and Y travel in mm). This design is drawn for 1258 and 1246 mm, this machine's own settings.
 4. Drill a 9.1 mm (23/64") hole in scrap and screw in one insert to check it grips.
@@ -46,13 +46,13 @@ Millimetres first, inches in brackets. Steps marked **BY HAND** or **MACHINE** b
 
 **You'll need:** the shopping list on the last pages (also docs/Shopping_List.md)
 
-1. 60 + 35 = 95 hex-drive 1/4-20 inserts, two kinds: 60 FLANGED (with a lip) for the base, up to 19.8 mm long; 35 FLUSH (no lip) for the strips, 13 mm long or less. Plus a 1/4-20 CNC clamp kit (bars, step blocks, studs) and star knobs.
-2. 100 x 1/4-20 x 5/8" LOW-HEAD socket cap screws (head about 2.7 mm high, up to 12.7 mm across), 10 x 3/8" x 1-1/2" dowel pins, 3/4" bench dogs, T-track clamps.
-3. 20 x #8 x 5/8" pan-head wood screws for the base, wood glue. Optional: a 1/2" MDF or plywood filler for behind the rear rail and 6 x #8 x 1" flat-head wood screws.
-4. A slot spacer for laying the strips: a 3/8" x 3/4" (9.5 x 19 mm) aluminium flat bar, 900-1200 mm long. Skip it if you have a 7th T-track.
-5. Bits: 1/4" centre-cutting upcut end mill, 1/4" compression bit (machine route), 60 degree V-bit, plus your 1-1/2" or 1" surfacing bit.
+1. 60 + 35 = 95 hex-drive 1/4-20 inserts, two kinds: 60 FLANGED (with a lip) for the base, up to 19.8 mm long; 35 FLUSH (no lip) for the strips, 13 mm long or less. Plus a 1/4-20 CNC clamp kit (bars, step blocks [[#18]](https://link.amazon/B06V3iO66), studs) and star knobs [[#19]](https://link.amazon/B0b0aOr1E).
+2. 100 x 1/4-20 x 5/8" LOW-HEAD socket cap screws [[#5]](https://www.amazon.com/s?k=1%2F4-20+x+5%2F8+low+head+socket+cap+screw) (head about 2.7 mm high, up to 12.7 mm across), 10 x 3/8" x 1-1/2" dowel pins [[#6]](https://www.amazon.com/s?k=3%2F8+x+1-1%2F2+dowel+pins), 3/4" bench dogs [[#17]](https://link.amazon/B018vtDhA), T-track clamps [[#16]](https://link.amazon/B09QxnuOI).
+3. 20 x #8 x 5/8" [[#7]](https://link.amazon/B00yCSn6t) pan-head wood screws for the base, wood glue [[#10]](https://link.amazon/B01WVphm2). Optional: a 1/2" MDF or plywood filler [[#25]](https://link.amazon/B04SkO0yA) for behind the rear rail and 6 x #8 x 1" flat-head wood screws.
+4. A slot spacer [[#24]](https://link.amazon/B0gP1p1Oa) for laying the strips: a 3/8" x 3/4" (9.5 x 19 mm) aluminium flat bar, 900-1200 mm long. Skip it if you have a 7th T-track.
+5. Bits: 1/4" centre-cutting upcut end mill, 1/4" compression bit [[#13]](https://link.amazon/B07atre4W) (machine route), 60 degree V-bit [[#14]](https://link.amazon/B0gROjrY9), plus your 1-1/2" or 1" surfacing bit [[#11]](https://link.amazon/B0hTFifqE).
 
-> **Tip:** The picture shows every hole: purple = dog holes, gold = clamp inserts, black = strip screws, blue/red/orange = pins.
+> **Tip:** The picture shows every hole: purple = dog holes, gold = clamp inserts [[#3]](https://link.amazon/B00vCiCtv), black = strip screws, blue/red/orange = pins.
 
 ## Step 4 - Cut sheet 1 (two cuts)
 
@@ -79,16 +79,16 @@ Millimetres first, inches in brackets. Steps marked **BY HAND** or **MACHINE** b
 4. The other offcut is strip blank 2 (S7 and spares).
 
 > **Tip:** The base halves are longer than the machine's travel, so they are always cut by hand.
-> **Tip:** Optional FILLER: 1270 x 215 mm (50" x 8 7/16") of 0.5" MDF or plywood for behind the rail. It is thinner on purpose, so it never needs surfacing.
+> **Tip:** Optional FILLER [[#25]](https://link.amazon/B04SkO0yA): 1270 x 215 mm (50" x 8 7/16") of 0.5" MDF or plywood for behind the rail. It is thinner on purpose, so it never needs surfacing.
 
 ## Step 6 - Lay the base on the machine
 
 ![Lay the base on the machine](../images/steps/ill_lay_base.png)
 
-**You'll need:** wood glue, a helper, clamps or weights, one base screw + ruler
+**You'll need:** wood glue [[#10]](https://link.amazon/B01WVphm2), a helper, clamps or weights, one base screw [[#7]](https://link.amazon/B00yCSn6t) + ruler
 
 1. The AltMill comes as a bare frame, so the base goes straight onto the crossbeams. (If you already fitted a table sheet, unscrew it from underneath first.)
-2. While the beams are bare, push one of your base screws up through a crossbeam hole. It must stand no more than 14 mm (9/16") above the beam; if it stands higher, get shorter screws.
+2. While the beams are bare, push one of your base screws [[#7]](https://link.amazon/B00yCSn6t) up through a crossbeam hole. It must stand no more than 14 mm (9/16") above the beam; if it stands higher, get shorter screws.
 3. Lay the FRONT HALF with its front edge flush with the front of the machine. Run a bead of glue on its back edge and push the REAR HALF tight against it. Centre both between the side rails.
 4. Check the seam sits on the middle crossbeam and the back edge on the rear crossbeam.
 
@@ -98,10 +98,10 @@ Millimetres first, inches in brackets. Steps marked **BY HAND** or **MACHINE** b
 
 ![Screw the base down from underneath](../images/steps/ill_underside.png)
 
-**You'll need:** #8 x 5/8" pan-head or truss-head wood screws, 3 mm (7/64") drill bit + tape, drill/driver, a helper
+**You'll need:** #8 x 5/8" pan-head or truss-head wood screws [[#7]](https://link.amazon/B00yCSn6t), 3 mm (7/64") drill bit [[#8]](https://link.amazon/B0el3L73d) + tape, drill/driver, a helper
 
-1. Pilot holes: wrap tape round a 3 mm (7/64") bit 16 mm (5/8") from its tip, the length of the screw. From underneath, drill up through each GREEN hole until the tape touches the beam: 20, 629, 686, 1294 mm from the base's left edge, on all 5 crossbeams.
-2. Drive a #8 x 5/8" wood screw into each pilot hole while a helper stands on the board above it. Snug only: MDF strips easily.
+1. Pilot holes: wrap tape round a 3 mm (7/64") [[#8]](https://link.amazon/B0el3L73d) bit 16 mm (5/8") from its tip, the length of the screw. From underneath, drill up through each GREEN hole until the tape touches the beam: 20, 629, 686, 1294 mm from the base's left edge, on all 5 crossbeams.
+2. Drive a #8 x 5/8" wood screw [[#7]](https://link.amazon/B00yCSn6t) into each pilot hole while a helper stands on the board above it. Snug only: MDF strips easily.
 3. Leave the other holes empty: they are under a track groove or an insert.
 
 > **Tip:** The hole positions are scaled from Sienci's drawing: measure your beams' holes from the left edge of the MDF and check they match before driving.
@@ -141,9 +141,9 @@ Millimetres first, inches in brackets. Steps marked **BY HAND** or **MACHINE** b
 
 ![Save the two reference points](../images/steps/ill_coords.png)
 
-**You'll need:** gSender, V-bit
+**You'll need:** gSender, V-bit [[#14]](https://link.amazon/B0gROjrY9)
 
-1. Fit the V-bit and home the machine.
+1. Fit the V-bit [[#14]](https://link.amazon/B0gROjrY9) and home the machine.
 2. Jog the bit over the pencil cross and lower it to about 1 mm above the MDF. Jog in 0.1 mm steps until the point sits exactly on the crossing. Look from the front, then from the side.
 3. Don't move. In the gSender console type  G21  and press Enter, then  G10 L20 P4 X50 Y50  and Enter. That tells the machine "this spot is 50 mm right of and 50 mm behind the board corner": G57 is now the board corner.
 4. Still without moving, type  G10 L20 P1 X0 Y0  and Enter. This spot is now X0 Y0 in G54: the DATUM, your everyday zero.
@@ -201,9 +201,9 @@ Millimetres first, inches in brackets. Steps marked **BY HAND** or **MACHINE** b
 
 ![Check the machine measures true](../images/steps/ill_scale.png)
 
-**You'll need:** V-bit, a good steel tape or long rule
+**You'll need:** V-bit [[#14]](https://link.amazon/B0gROjrY9), a good steel tape or long rule
 
-1. Choose G54. Lower the V-bit until it just pricks the MDF at X75 Y75 (point A). Lift, move to X1075 Y75 and prick again (B). Lift, move to X75 Y1075 and prick (C).
+1. Choose G54. Lower the V-bit [[#14]](https://link.amazon/B0gROjrY9) until it just pricks the MDF at X75 Y75 (point A). Lift, move to X1075 Y75 and prick again (B). Lift, move to X75 Y1075 and prick (C).
 2. Measure A to B and A to C with the tape. Both must be exactly 1000 mm.
 3. If either is out by more than 0.4 mm (1/64"), calibrate that axis in gSender (Tools > Calibrate > Axis tuning) and repeat.
 
@@ -242,7 +242,7 @@ Millimetres first, inches in brackets. Steps marked **BY HAND** or **MACHINE** b
 3. Safe Z in the same window: 5 mm is fine on a bare board. With clamps on the bed, set it higher than the tallest clamp.
 4. Open the bit with Edit... and type the values from the picture. Do it once; VCarve keeps them for the job.
 
-> **Tip:** 60 degree V-bit for the grid: type V-Bit, angle 60, pass depth 1 mm, 18000 rpm, 2500 mm/min, plunge 600 mm/min.
+> **Tip:** 60 degree V-bit [[#14]](https://link.amazon/B0gROjrY9) for the grid: type V-Bit, angle 60, pass depth 1 mm, 18000 rpm, 2500 mm/min, plunge 600 mm/min.
 > **Tip:** File > Save the job as a .crv: next time you only open it and save the G-code again.
 
 ## G-code 4 - Pocket toolpath, field by field
@@ -263,8 +263,8 @@ Millimetres first, inches in brackets. Steps marked **BY HAND** or **MACHINE** b
 2. Cutting a part out: Machine Vectors = Outside. Following a line, like the grid: Machine Vectors = On.
 3. Tabs: tick Add tabs, then Edit Tabs. Click the outline to add one, drag it to move it, click it to remove it.
 
-> **Tip:** V-bit does not mean V-Carve. The V-Carve / Engraving toolpath fills closed shapes such as letters and works out the depth from their width. Grid lines have no width, so the grid is a Profile toolpath, On, with the V-bit as the tool.
-> **Tip:** Compression bit: its first pass must be deeper than its upcut tip (often 5-6 mm), or the top edge frays.
+> **Tip:** V-bit [[#14]](https://link.amazon/B0gROjrY9) does not mean V-Carve. The V-Carve / Engraving toolpath fills closed shapes such as letters and works out the depth from their width. Grid lines have no width, so the grid is a Profile toolpath, On, with the V-bit as the tool.
+> **Tip:** Compression bit [[#13]](https://link.amazon/B07atre4W): its first pass must be deeper than its upcut tip (often 5-6 mm), or the top edge frays.
 
 ## G-code 6 - Preview it, then save the file
 
@@ -352,8 +352,8 @@ Millimetres first, inches in brackets. Steps marked **BY HAND** or **MACHINE** b
 
 **You'll need:** nothing yet: this page explains the job
 
-1. The base job cuts three things with the 1/4" end mill: 6 long grooves for the T-tracks, 60 holes for threaded inserts and 35 smaller relief holes.
-2. The insert holes come in pairs across each strip position: the strips will be screwed into them. Each has a shallow 12 mm recess, 2 mm deep, for the lip of a flanged insert, and goes right through the base, because the inserts (19.8 mm) are longer than the base is thick.
+1. The base job cuts three things with the 1/4" end mill [[#12]](https://www.amazon.com/s?k=1%2F4+inch+upcut+spiral+end+mill+2+flute+carbide+1+inch+cut+length): 6 long grooves for the T-tracks [[#1]](https://link.amazon/B04QSCMSQ), 60 holes for threaded inserts and 35 smaller relief holes.
+2. The insert holes come in pairs across each strip position: the strips will be screwed into them. Each has a shallow 12 mm recess, 2 mm deep, for the lip of a flanged insert [[#2]](https://link.amazon/B026wd0aD), and goes right through the base, because the inserts (19.8 mm) are longer than the base is thick.
 3. So every insert row lies between crossbeams: a through cut over a beam would hit aluminium.
 4. The relief holes are for clamp studs. Each strip later gets 5 threaded inserts on its centre line for hold-down clamps, in holes that go right through the strip. A stud screwed down through one comes out underneath. The relief hole is an empty 7.94 mm hole, 9.5 mm deep, in the base directly below, so the stud has room.
 5. Without it the stud would hit the base: the clamp would not tighten, or the stud would lift the strip. Nothing goes in a relief hole.
@@ -393,9 +393,9 @@ Millimetres first, inches in brackets. Steps marked **BY HAND** or **MACHINE** b
 
 ![Run the base job](../images/steps/st_base_close.png)
 
-**You'll need:** 1/4" centre-cutting end mill, the toolpath files from the last page, one T-track
+**You'll need:** 1/4" centre-cutting end mill [[#12]](https://www.amazon.com/s?k=1%2F4+inch+upcut+spiral+end+mill+2+flute+carbide+1+inch+cut+length), the toolpath files from the last page, one T-track [[#1]](https://link.amazon/B04QSCMSQ)
 
-1. Fit the 1/4" end mill and home. Set up as in Step 8: G57, no X or Y zeroing.
+1. Fit the 1/4" end mill [[#12]](https://www.amazon.com/s?k=1%2F4+inch+upcut+spiral+end+mill+2+flute+carbide+1+inch+cut+length) and home. Set up as in Step 8: G57, no X or Y zeroing.
 2. Zero Z on the skimmed base top (paper under the bit, or your touch plate).
 3. Run Dado test. Lay a track in the groove: it should drop in with no side play and sit flush or a hair low. Too tight or loose? Correct the tool diameter and re-make the toolpath.
 4. Run Dados (it re-cuts the test groove harmlessly), then Insert recesses, Insert holes and Relief holes.
@@ -409,7 +409,7 @@ Millimetres first, inches in brackets. Steps marked **BY HAND** or **MACHINE** b
 
 ![Square the groove fronts, test the tracks](../images/steps/ill_dado_front.png)
 
-**You'll need:** sharp chisel (3/4" or narrower), steel rule, 6 T-tracks
+**You'll need:** sharp chisel (3/4" or narrower), steel rule, 6 T-tracks [[#1]](https://link.amazon/B04QSCMSQ)
 
 1. The bit could not reach the front edge, so each groove stops 1/8" short of it with rounded corners. Pare the red area away with the chisel, down to the groove floor, so the groove runs out through the front edge at full width.
 2. Slide each track in from the front until its front end is flush with the front edge of the base.
@@ -423,7 +423,7 @@ Millimetres first, inches in brackets. Steps marked **BY HAND** or **MACHINE** b
 
 ![Screw the tracks down](../images/steps/st_tracks_close.png)
 
-**You'll need:** #6 x 3/8" flat-head screws (or what fits your track), 1.5 mm (1/16") drill bit, drill/driver
+**You'll need:** #6 x 3/8" flat-head screws [[#9]](https://link.amazon/B0aMTPkno) (or what fits your track), 1.5 mm (1/16") drill bit, drill/driver
 
 1. With each track in place and flush at the front, mark through its screw holes, or drill straight through them: a 1/16" pilot about 6 mm (1/4") deep.
 2. Drive the screws until the heads sit below the bottom of the slot. Only 9.9 mm (25/64") of MDF is left under the groove, so the screw must not be longer than 10 mm (3/8").
@@ -451,11 +451,11 @@ Millimetres first, inches in brackets. Steps marked **BY HAND** or **MACHINE** b
 
 ![Machine-cut strips: set up the blank](../images/steps/ill_machine_strips.png)
 
-**You'll need:** 1/4" compression or downcut bit, 6 wood screws (or T-track clamps), AutoZero touch plate
+**You'll need:** 1/4" compression or downcut bit [[#13]](https://link.amazon/B07atre4W), 6 wood screws (or T-track clamps [[#16]](https://link.amazon/B09QxnuOI)), AutoZero touch plate
 
 1. Each blank gives 6 strips: one 195 mm edge strip and five 173.3 mm. Run this job twice: blank 1 gives S1-S6, blank 2 gives S7 + 5 spares.
 2. Lay the blank on the bed with its long side (1245 mm) running LEFT-RIGHT, about 25 mm behind the front edge of the base and centred left-right (picture).
-3. Fasten it with 3 screws along the front edge and 3 along the rear edge, each about 12 mm in from that edge. Not on the ends: the cut runs there. Tracks already in? Use T-track clamps instead.
+3. Fasten it with 3 screws along the front edge and 3 along the rear edge, each about 12 mm in from that edge. Not on the ends: the cut runs there. Tracks already in? Use T-track clamps [[#16]](https://link.amazon/B09QxnuOI) instead.
 4. Fit the 1/4" bit. In the Workspace menu choose G55 (the spare one), so G54 and G57 stay untouched.
 5. Put the touch plate on the blank's front-left corner and probe XYZ (Probe tab). If the bit can't reach it, slide the blank a little right or back.
 
@@ -495,13 +495,13 @@ Millimetres first, inches in brackets. Steps marked **BY HAND** or **MACHINE** b
 
 ![Lay the strips in place](../images/steps/st_strips_half.png)
 
-**You'll need:** a slot spacer (Step 3: flat bar, 7th T-track or 3/8" drill bits), T-track clamps
+**You'll need:** a slot spacer [[#24]](https://link.amazon/B0gP1p1Oa) (Step 3: flat bar, 7th T-track or 3/8" drill bits), T-track clamps [[#16]](https://link.amazon/B09QxnuOI)
 
 1. Put a spacer in the first slot. Lay S1 (wide) to its left, front end flush with the front of the base, pushed right against the spacer. Its outer edge ends about 0.5 mm in from the base edge.
 2. Move the spacer along: each next strip goes against it, S7 (wide) last on the right.
 3. Lay the REAR RAIL tight behind the strips, centred left-right.
-4. Clamp each strip with T-track clamps in the neighbouring slots. Hold the rail with two clamps reaching back over it.
-5. Optional: lay the FILLER behind the rail with a 1.5 mm (1/16") gap and fasten it by hand with 6 countersunk #8 x 1" wood screws.
+4. Clamp each strip with T-track clamps [[#16]](https://link.amazon/B09QxnuOI) in the neighbouring slots. Hold the rail with two clamps reaching back over it.
+5. Optional: lay the FILLER [[#25]](https://link.amazon/B04SkO0yA) behind the rail with a 1.5 mm (1/16") gap and fasten it by hand with 6 countersunk #8 x 1" wood screws.
 
 > **Tip:** The picture shows the first four strips laid; the holes come in the next step.
 > **Tip:** Before you lay S1 and S7: the outer 13 mm (left) and 6 mm (right) of the base are beyond the skim, so they stand proud. Rip a rabbet 17 mm wide x 1.5 mm deep along the BOTTOM outer edge of S1 and S7 (table saw), so they sit flat.
@@ -512,7 +512,7 @@ Millimetres first, inches in brackets. Steps marked **BY HAND** or **MACHINE** b
 
 1. A spacer is anything exactly 9.5 mm (3/8") thick that drops into the slot opening and stands up between two strips. Check with calipers that it slides in without forcing.
 2. Best: a 3/8" x 3/4" (9.5 x 19 mm) aluminium flat bar, 900-1200 mm long, from a hardware store's metal rack or Amazon.
-3. A spare T-track turned on its side works too: its height becomes the gap.
+3. A spare T-track [[#1]](https://link.amazon/B04QSCMSQ) turned on its side works too: its height becomes the gap.
 4. No bar? Use 3/8" drill bits held by their shanks, two per gap, one near each end.
 5. One spacer is enough: lay a strip against it, clamp the strip, then move the spacer to the next gap.
 
@@ -544,17 +544,17 @@ Millimetres first, inches in brackets. Steps marked **BY HAND** or **MACHINE** b
 5. Preview, then save six files with the Grbl (mm) post. Leave the GRID layers for Step 17.
 
 > **Tip:** Why 20.45 mm? Strip thickness plus 1 mm, because MDF is never exactly its nominal size. If yours is thicker than 19.45 mm, use your thickness + 1 mm.
-> **Tip:** Under every screw hole is the empty 12 mm recess, so the over-cut hits nothing: that is why the base inserts go in later (Step 15).
+> **Tip:** Under every screw hole is the empty 12 mm recess, so the over-cut hits nothing: that is why the base inserts [[#2]](https://link.amazon/B026wd0aD) go in later (Step 15).
 
 ## Step 14 (3) - Run the top job
 
 ![Run the top job](../images/steps/st_strips_all.png)
 
-**You'll need:** 1/4" centre-cutting end mill, the six toolpath files, one dowel pin
+**You'll need:** 1/4" centre-cutting end mill [[#12]](https://www.amazon.com/s?k=1%2F4+inch+upcut+spiral+end+mill+2+flute+carbide+1+inch+cut+length), the six toolpath files, one dowel pin [[#6]](https://www.amazon.com/s?k=3%2F8+x+1-1%2F2+dowel+pins)
 
 1. Check every strip is clamped and no clamp sits where a hole will be drilled (compare with the top-view picture in Step 3).
 2. Home, then set up as in Steps 8 and 8 (2): G57, no X or Y zeroing, Z zero on top of a strip.
-3. Run 0 Pin test and try a dowel pin in the hole. It should push in by hand with no wobble. Too tight? Set Pocket Allowance to -0.025 in Pin test and 3 Pin holes (0.05 mm wider), Calculate, save and run the test again. Too loose: +0.025, and test on a different hole.
+3. Run 0 Pin test and try a dowel pin [[#6]](https://www.amazon.com/s?k=3%2F8+x+1-1%2F2+dowel+pins) in the hole. It should push in by hand with no wobble. Too tight? Set Pocket Allowance to -0.025 in Pin test and 3 Pin holes (0.05 mm wider), Calculate, save and run the test again. Too loose: +0.025, and test on a different hole.
 4. Run the rest: 1 Counterbores, 2 Screw holes, 3 Pin holes, 4 Dog holes, 5 Clamp holes. Move a clamp between files if it is in the way, one at a time, so the strips never shift.
 5. Vacuum the chips out of the holes.
 
@@ -565,7 +565,7 @@ Millimetres first, inches in brackets. Steps marked **BY HAND** or **MACHINE** b
 
 ![Lift the strips, drive the base inserts](../images/steps/ill_insert_base.png)
 
-**You'll need:** 60 FLANGED inserts (with a lip), bolt about 40 mm long + nut, or an insert tool / hex key, drill/driver or wrench
+**You'll need:** 60 FLANGED inserts [[#2]](https://link.amazon/B026wd0aD) (with a lip), bolt about 40 mm long + nut, or an insert tool [[#4]](https://link.amazon/B0gYP55Z5) / hex key, drill/driver or wrench
 
 1. Number every strip (S1-S7) and the rail in pencil and mark which end is the front. Unclamp, lift them off, leave the spacers in.
 2. Thread a nut onto the bolt, then thread an insert on after it. Tighten the nut down against the insert so they turn together.
@@ -575,13 +575,13 @@ Millimetres first, inches in brackets. Steps marked **BY HAND** or **MACHINE** b
 
 > **Tip:** Look from two sides while you start each one: an insert that goes in crooked won't line up with its strip screw.
 > **Tip:** Measure the lip of your inserts before cutting: the recess is 12 mm wide and 2 mm deep. A lip left standing proud would hold the strip off the base.
-> **Tip:** The base inserts go in now, not before the top job: the screw holes in Step 14 cut 1 mm into the empty recesses, where the inserts would have been in the way.
+> **Tip:** The base inserts [[#2]](https://link.amazon/B026wd0aD) go in now, not before the top job: the screw holes in Step 14 cut 1 mm into the empty recesses, where the inserts would have been in the way.
 
 ## Step 15 (2) - Fit the clamp inserts, lay the strips back
 
 ![Fit the clamp inserts, lay the strips back](../images/steps/ill_flip.png)
 
-**You'll need:** 35 FLUSH 1/4-20 inserts, 13 mm or shorter, insert tool, or a 1/4-20 bolt with two nuts locked together, a 1/4-20 stud, thin CA glue (optional)
+**You'll need:** 35 FLUSH 1/4-20 inserts [[#3]](https://link.amazon/B00vCiCtv), 13 mm or shorter, insert tool [[#4]](https://link.amazon/B0gYP55Z5), or a 1/4-20 bolt with two nuts locked together, a 1/4-20 stud, thin CA glue (optional)
 
 1. Test first: drive one insert into an offcut of the same MDF, in a 9.1 mm hole. It must go in straight, take firm effort and not bulge the face.
 2. Turn a strip upside down on a flat bench. Its clamp-insert holes are the 5 small holes on the centre line, between the big dog holes.
@@ -595,10 +595,10 @@ Millimetres first, inches in brackets. Steps marked **BY HAND** or **MACHINE** b
 
 ![Screw the strips down](../images/steps/ill_screw.png)
 
-**You'll need:** 1/4-20 x 5/8" low-head socket screws, the hex key that fits them
+**You'll need:** 1/4-20 x 5/8" low-head socket screws [[#5]](https://www.amazon.com/s?k=1%2F4-20+x+5%2F8+low+head+socket+cap+screw), the hex key that fits them
 
 1. Check one screw first: the head (12.4 mm) must drop into a counterbore (13.5 mm) without touching the sides, and sit below the top.
-2. Screw each strip and the rear rail down through the counterbored holes into the base inserts. Start every screw in a strip by hand before tightening any.
+2. Screw each strip and the rear rail down through the counterbored holes into the base inserts [[#2]](https://link.amazon/B026wd0aD). Start every screw in a strip by hand before tightening any.
 3. Snug, not tight: MDF crushes.
 4. Pull the spacers out.
 
@@ -609,15 +609,15 @@ Millimetres first, inches in brackets. Steps marked **BY HAND** or **MACHINE** b
 
 ![Skim the top flat](../images/steps/ill_surface_top.png)
 
-**You'll need:** surfacing bit, the gcode/surface_TOP_strips_rail file for that bit, pencil
+**You'll need:** surfacing bit [[#11]](https://link.amazon/B0hTFifqE), the gcode/surface_TOP_strips_rail file for that bit, pencil
 
 1. Take out all dogs, pins, clamps and spacers. Check every strip screw is down in its counterbore.
 2. Scribble pencil lines over all the strips and the rear rail.
-3. Fit the surfacing bit and home. Set up as in Steps 8 and 8 (2): G57, no X or Y zeroing, Z zero on the highest point of the top.
+3. Fit the surfacing bit [[#11]](https://link.amazon/B0hTFifqE) and home. Set up as in Steps 8 and 8 (2): G57, no X or Y zeroing, Z zero on the highest point of the top.
 4. Run gcode/surface_TOP_strips_rail_1.5in_bit.gcode. Each run takes 0.4 mm (0.016") off.
 5. Pencil left anywhere? Lower Z0 by 0.3 mm and run it again, until every line is gone.
 
-> **Tip:** The strips and the rear rail end up in one flat plane, parallel to the machine's own travel. The filler behind sits lower, so 8 ft sheets slide straight over it.
+> **Tip:** The strips and the rear rail end up in one flat plane, parallel to the machine's own travel. The filler [[#25]](https://link.amazon/B04SkO0yA) behind sits lower, so 8 ft sheets slide straight over it.
 > **Tip:** The screw heads are 10.0 mm (25/64") down, far below the cut.
 > **Tip:** The bit can't reach the outer 13 mm of S1 or 6 mm of S7, so a small ledge is left there. Sand or plane it flush after each skim.
 
@@ -625,10 +625,10 @@ Millimetres first, inches in brackets. Steps marked **BY HAND** or **MACHINE** b
 
 ![Engrave the grid](../images/steps/ill_grid.png)
 
-**You'll need:** 60 degree V-bit, 1/4" shank, touch plate, gcode/engrave_GRID_60deg_vbit.gcode, vacuum
+**You'll need:** 60 degree V-bit [[#14]](https://link.amazon/B0gROjrY9), 1/4" shank, touch plate, gcode/engrave_GRID_60deg_vbit.gcode, vacuum
 
 1. Do it straight after the skim (Step 17). Take out every dog, pin, stud and clamp: the lines run right across the top.
-2. Fit the V-bit and home. Choose G57 in the Workspace menu. Don't zero X or Y: the file uses the stored G57 zero.
+2. Fit the V-bit [[#14]](https://link.amazon/B0gROjrY9) and home. Choose G57 in the Workspace menu. Don't zero X or Y: the file uses the stored G57 zero.
 3. Zero Z only, on the skimmed top, with the touch plate (Probe > Z). Probe slowly: a V-bit tip chips easily.
 4. Load engrave_GRID_60deg_vbit.gcode. Click Outline: the bit should trace a 1200 mm square, its back edge on the rear rail. Then Start. It runs about 50 minutes at 18000 rpm.
 5. When it ends, vacuum the lines clean. A wipe of sanding sealer keeps them crisp.
@@ -640,11 +640,11 @@ Millimetres first, inches in brackets. Steps marked **BY HAND** or **MACHINE** b
 
 ![The grid in VCarve instead (optional)](../images/steps/ill_vcarve_grid.png)
 
-**You'll need:** VCarve + your top job from Step 14 (2), 60 degree V-bit
+**You'll need:** VCarve + your top job from Step 14 (2), 60 degree V-bit [[#14]](https://link.amazon/B0gROjrY9)
 
 1. Skip this page if you ran the ready-made file in Step 17 (2): it cuts the same grid.
 2. Open the top job you made in Step 14 (2): the grid is already in it. Hide every layer except the two GRID layers.
-3. Toolpath 1: right-click GRID_MINOR_25mm > Select Layer Vectors. Click the PROFILE Toolpath icon (not V-Carve). Start 0, Cut 0.5, Tool = 60 degree V-bit, Machine Vectors = On, no tabs. Name it Grid minor, Calculate.
+3. Toolpath 1: right-click GRID_MINOR_25mm > Select Layer Vectors. Click the PROFILE Toolpath icon (not V-Carve). Start 0, Cut 0.5, Tool = 60 degree V-bit [[#14]](https://link.amazon/B0gROjrY9), Machine Vectors = On, no tabs. Name it Grid minor, Calculate.
 4. Toolpath 2: click an empty spot, then the same with GRID_MAJOR_100mm and Cut 1. Name it Grid major, Calculate. The border is on this layer.
 5. Both use the same bit. Save each with the Grbl (mm) post and run them as in Step 17 (2): G57, Z zeroed on the top.
 
@@ -722,7 +722,7 @@ Millimetres first, inches in brackets. Steps marked **BY HAND** or **MACHINE** b
 
 ![Cut it, zero on the spoilboard (BOTTOM)](../images/steps/ill_sq_zero_bottom.png)
 
-**You'll need:** 1/4" end mill, touch plate, screws, the two BOTTOM files
+**You'll need:** 1/4" end mill [[#12]](https://www.amazon.com/s?k=1%2F4+inch+upcut+spiral+end+mill+2+flute+carbide+1+inch+cut+length), touch plate, screws, the two BOTTOM files
 
 1. Vacuum the spoilboard and the offcut's underside: a chip under it lifts it. Screw the offcut down flat through the waste, at the 4 places shown in Step 18 (4), heads sunk flush. Leave room for the touch plate beside it.
 2. Choose G55 in gSender. Jog to the offcut's front-left corner and zero X and Y there.
@@ -738,7 +738,7 @@ Millimetres first, inches in brackets. Steps marked **BY HAND** or **MACHINE** b
 
 ![Or cut it, zero on the offcut (TOP)](../images/steps/ill_sq_zero_top.png)
 
-**You'll need:** 1/4" end mill, touch plate, screws, the two TOP files
+**You'll need:** 1/4" end mill [[#12]](https://www.amazon.com/s?k=1%2F4+inch+upcut+spiral+end+mill+2+flute+carbide+1+inch+cut+length), touch plate, screws, the two TOP files
 
 1. Skip this page if you used BOTTOM.
 2. Clean both faces. Screw the offcut down flat through the waste, at the 4 places shown in Step 18 (4), heads sunk flush.
@@ -755,9 +755,9 @@ Millimetres first, inches in brackets. Steps marked **BY HAND** or **MACHINE** b
 
 ![Use the datum square](../images/steps/ill_square.png)
 
-**You'll need:** 4 dowel pins
+**You'll need:** 4 dowel pins [[#6]](https://www.amazon.com/s?k=3%2F8+x+1-1%2F2+dowel+pins)
 
-1. Push the 4 dowel pins through the square into the 4 pin holes at the front-left of strip S1. The square's inside corner now sits exactly on the DATUM.
+1. Push the 4 dowel pins [[#6]](https://www.amazon.com/s?k=3%2F8+x+1-1%2F2+dowel+pins) through the square into the 4 pin holes at the front-left of strip S1. The square's inside corner now sits exactly on the DATUM.
 2. Every job: push the workpiece into the corner against both inside edges and clamp it.
 3. In VCarve set the job's XY datum to bottom-left. Set Safe Z and the start position as in Step 18 (9). In gSender choose G54 and zero Z. That's all: X and Y are already right.
 4. Lift the square off its pins when you need the whole bed.
@@ -783,11 +783,11 @@ Millimetres first, inches in brackets. Steps marked **BY HAND** or **MACHINE** b
 
 ![Full 4x8 sheet - pass 1](../images/steps/ill_fullsheet1.png)
 
-**You'll need:** 2 roller stands, dowel pins, screws or plastic brads
+**You'll need:** 2 roller stands [[#20]](https://link.amazon/B0aVIChBI), dowel pins [[#6]](https://www.amazon.com/s?k=3%2F8+x+1-1%2F2+dowel+pins), screws or plastic brads [[#27]](https://link.amazon/B0ip3IS1l)
 
 1. Once only: select G57, type  G21 , then  G0 X50 Y12.7 , then  G10 L20 P3 X0 Y0. That saves the sheet origin as G56.
 2. Remove the datum square. Put pins in the 3 edge-stop holes on the left and in the 2 end-stop holes in the rear rail (the orange dots).
-3. Slide the sheet in from the front with its long edge against the left pins, and push it back until its far end touches an end-stop pin. The near half rests on a roller stand.
+3. Slide the sheet in from the front with its long edge against the left pins, and push it back until its far end touches an end-stop pin. The near half rests on a roller stand [[#20]](https://link.amazon/B0aVIChBI).
 4. Fasten it in the waste margins, then pull the two end-stop pins. In G56 cut the two pin holes first, push pins through them into the board, then cut the rest of TILE 2 (the far half of your drawing).
 
 > **Tip:** In VCarve Pro: job 1219.2 x 2438.4 mm (48 x 96"), Toolpaths > Tiling, tile height 1219.2 mm. Draw the two 9.58 mm pin holes at X 25.4 and 1193.8, Y 1219.2. Keep parts 32 mm (1 1/4") away from the long edges.
@@ -808,8 +808,8 @@ Millimetres first, inches in brackets. Steps marked **BY HAND** or **MACHINE** b
 
 ![Replace a worn strip](../images/steps/ill_replace.png)
 
-1. Replace a strip when about 3 mm (1/8") is left above the screw heads. With low-head screws that is after about 6.8 mm (17/64") of surfacing.
-2. Cut the new one by hand (12H) or on the machine (12M), then repeat Steps 13-17 for that strip only (no base inserts: they stay in).
+1. Replace a strip when about 3 mm (1/8") is left above the screw heads. With low-head screws [[#5]](https://www.amazon.com/s?k=1%2F4-20+x+5%2F8+low+head+socket+cap+screw) that is after about 6.8 mm (17/64") of surfacing.
+2. Cut the new one by hand (12H) or on the machine (12M), then repeat Steps 13-17 for that strip only (no base inserts [[#2]](https://link.amazon/B026wd0aD): they stay in).
 
 > **Tip:** The base, tracks, datum and grid positions never change.
 
@@ -817,12 +817,12 @@ Millimetres first, inches in brackets. Steps marked **BY HAND** or **MACHINE** b
 
 ![Hold your work down](../images/steps/ill_holddown.png)
 
-**You'll need:** T-track clamps, bench dogs, 1/4-20 studs + knobs
+**You'll need:** T-track clamps [[#16]](https://link.amazon/B09QxnuOI), bench dogs [[#17]](https://link.amazon/B018vtDhA), 1/4-20 studs + knobs [[#19]](https://link.amazon/B0b0aOr1E)
 
-1. A  T-track clamps: slide a T-bolt into a track from the front, bring the stud up through the slot gap, and clamp over the edge of the work. Put a block the same height as the work under the back of the clamp.
-2. B  Bench dogs: two dogs in one strip make a straight fence, a third in the next strip makes an end stop. Push the work against them and clamp it.
-3. C  Clamp inserts: a 1/4-20 stud in a gold insert in a strip, with a clamp bar over it. Step by step on the next page.
-4. Thin or small parts: double-sided tape, or blue tape and CA glue, straight onto the strips. Screws or plastic brads into the strips are fine too: the strips are sacrificial.
+1. A  T-track clamps [[#16]](https://link.amazon/B09QxnuOI): slide a T-bolt into a track from the front, bring the stud up through the slot gap, and clamp over the edge of the work. Put a block the same height as the work under the back of the clamp.
+2. B  Bench dogs [[#17]](https://link.amazon/B018vtDhA): two dogs in one strip make a straight fence, a third in the next strip makes an end stop. Push the work against them and clamp it.
+3. C  Clamp inserts [[#3]](https://link.amazon/B00vCiCtv): a 1/4-20 stud in a gold insert in a strip, with a clamp bar over it. Step by step on the next page.
+4. Thin or small parts: double-sided tape, or blue tape and CA glue, straight onto the strips. Screws or plastic brads [[#27]](https://link.amazon/B0ip3IS1l) into the strips are fine too: the strips are sacrificial.
 
 > **Tip:** Before every job, check in the preview that no toolpath crosses a clamp, a dog or a stud.
 > **Tip:** T-bolt studs must be 19 mm (3/4") longer than on a bare track, because the strip sits on top of it.
@@ -833,12 +833,12 @@ Millimetres first, inches in brackets. Steps marked **BY HAND** or **MACHINE** b
 
 ![Clamping with the strip inserts](../images/steps/ill_clamp_insert.png)
 
-**You'll need:** 1/4-20 stud (work thickness + about 45 mm), clamp bar + step block, washer + star knob
+**You'll need:** 1/4-20 stud (work thickness + about 45 mm), clamp bar + step block [[#18]](https://link.amazon/B06V3iO66), washer + star knob [[#19]](https://link.amazon/B0b0aOr1E)
 
 1. Pick the inserts nearest the work. They are on each strip's centre line at Y = 204, 407, 610, 814, 1017 mm in G54 (from the datum), on X = 59, 242, 424, 607, 790, 973, 1156 mm.
 2. Thread the stud in by hand at least 10 full turns. Never force it: if it stops hard it has reached the bottom of the relief hole, so back it out one turn, or it pushes the strip up.
-3. Slip the bar's slot over the stud. Nose 10-15 mm onto the work, heel on the step block at the work's height or a step higher.
-4. Slide the bar so the stud is as close to the work as it can be, then add the washer and star knob. Hand tight only: the insert sits in MDF.
+3. Slip the bar's slot over the stud. Nose 10-15 mm onto the work, heel on the step block [[#18]](https://link.amazon/B06V3iO66) at the work's height or a step higher.
+4. Slide the bar so the stud is as close to the work as it can be, then add the washer and star knob [[#19]](https://link.amazon/B0b0aOr1E). Hand tight only: the insert sits in MDF.
 5. Use two or more clamps, on opposite sides of the work.
 
 > **Tip:** Clamps stand well above the work. In VCarve set Safe Z (Material Setup) higher than the tallest clamp, and check the gSender Outline clears every clamp.
@@ -851,7 +851,7 @@ Millimetres first, inches in brackets. Steps marked **BY HAND** or **MACHINE** b
 **You'll need:** your longest bit, a slip of paper
 
 1. Home the machine. In the gSender console send $$ and check $20=1 (soft limits on). Write down your $132 value (Z travel in mm) so you can put it back.
-2. Fit your LONGEST bit. Jog over a slot gap and lower Z slowly until the tip just pinches a slip of paper on top of a T-track.
+2. Fit your LONGEST bit. Jog over a slot gap and lower Z slowly until the tip just pinches a slip of paper on top of a T-track [[#1]](https://link.amazon/B04QSCMSQ).
 3. Read the MACHINE Z position (MPos, not the work position). It is a negative number, for example -118.4.
 4. Send $132= that distance less 0.5 mm, without the minus sign: for example $132=117.9. The controller now refuses any move that takes the spindle lower.
 
@@ -877,7 +877,7 @@ Millimetres first, inches in brackets. Steps marked **BY HAND** or **MACHINE** b
 ![Limits - sheets, surfacing and height](../images/track_section.png)
 
 1. Largest pocket / engraving area (bit centre): X 1258.5 mm (49.55"), Y 1246.5 mm (49.07"). Plus the bit radius on each side
-2. Area the 1.5" surfacing bit covers: X 1296.6 mm (51.05"), Y 1284.6 mm (50.57"). 
+2. Area the 1.5" surfacing bit [[#11]](https://link.amazon/B0hTFifqE) covers: X 1296.6 mm (51.05"), Y 1284.6 mm (50.57"). 
 3. Area the 1" surfacing bit covers: X 1283.9 mm (50.55"), Y 1271.9 mm (50.07"). 
 4. Sheets longer than the travel: X 1219 mm (48") wide, Y 2438 mm (96") in 2 passes. Registration pins, Part 5; only what is under the spindle in each pass is cut
 5. Height under the gantry: 119.8 mm (4.72") above the work surface (158.8 mm (6.25") above the crossbeams less the two 19.4 mm (0.77") layers)
@@ -885,37 +885,43 @@ Millimetres first, inches in brackets. Steps marked **BY HAND** or **MACHINE** b
 
 ## Shopping list
 
-Already on hand: 2 x 4x8 sheets of 3/4" MDF, 6 x 48" T-track, 1" and 1-1/2" surfacing bits.
+"Item used" links open the product used for this build. "Search" links open an Amazon search: pick a well-reviewed listing that matches the description and size. Check the size on the page before you buy, because listings change.
 
-| Item | Qty | Notes | Amazon |
-|---|---|---|---|
-| **Hardware for the build** | | | |
-| 1/4"-20 FLANGED threaded inserts for soft wood, hex-drive (BASE) | 60 + spares | 60 in the base. Lip up to 11.5 mm across sits in a 12 mm recess; up to 19.8 mm long (the holes go right through). 9.1 mm (23/64") hole | [search](https://www.amazon.com/s?k=1%2F4-20+flanged+threaded+insert+wood+hex+drive) |
-| 1/4"-20 FLUSH threaded inserts for soft wood, hex-drive, no lip, 13 mm (1/2") long or less (STRIPS) | 35 + 5 spare | 5 per strip, driven from the strip's underside. Same 9.1 mm (23/64") hole. No lip, or the strip won't sit flat | [search](https://www.amazon.com/s?k=1%2F4-20+threaded+insert+wood+hex+drive+1%2F2+inch) |
-| Threaded insert installation tool 1/4-20 | 1 | keeps inserts square | [search](https://www.amazon.com/s?k=threaded+insert+installation+tool+1%2F4-20) |
-| 1/4"-20 x 5/8" LOW-HEAD socket cap screws (head about 2.7 mm high) | 100 | need 60; head up to 12.7 mm across fits the 13.5 mm counterbore. Standard socket heads also fit but halve the wear life | [search](https://www.amazon.com/s?k=1%2F4-20+x+5%2F8+low+head+socket+cap+screw) |
-| 3/8" x 1-1/2" steel dowel pins | 10-pack | datum square (4); for full sheets instead: edge stops (3) + end stops (2) + registration (2) | [search](https://www.amazon.com/s?k=3%2F8+x+1-1%2F2+dowel+pins) |
-| #8 x 5/8" pan-head wood screws (base to crossbeams, from underneath) | 20 | 4 per crossbeam. Sienci's spec is 3/4" long; 5/8" keeps the tip well below the skimmed base top | [search](https://www.amazon.com/s?k=%238+x+5%2F8+wood+screws+pan+head) |
-| 7/64" (3 mm) drill bit | 1 | pilot holes for the base screws, drilled from underneath through the crossbeam holes | [search](https://www.amazon.com/s?k=7%2F64+inch+drill+bit) |
-| Flat-head screws for the track (#6 x 3/8" or what fits your track's countersinks) | 1 box | must not exit the 3/4" base | [search](https://www.amazon.com/s?k=%236+x+3%2F8+flat+head+wood+screws) |
-| Wood glue | 1 small bottle | base seam | [search](https://www.amazon.com/s?k=wood+glue) |
-| **Bits (1/4" shank; your 1" and 1-1/2" surfacing bits cover the surfacing)** | | | |
-| 1/4" 2-flute UPCUT spiral end mill, solid carbide, centre-cutting, 1" cut length | 1 (+1 spare) | dados, every hole, datum square. Must be centre-cutting: the small holes are plunged. Measure its real diameter and enter it in VCarve | [search](https://www.amazon.com/s?k=1%2F4+inch+upcut+spiral+end+mill+2+flute+carbide+1+inch+cut+length) |
-| 1/4" COMPRESSION spiral bit, 2-flute carbide, 7/8" to 1" cut length (or a 1/4" downcut) | 1 | machine route only (Step 12M): cuts the strips out of the blank with clean top and bottom edges | [search](https://www.amazon.com/s?k=1%2F4+inch+compression+spiral+router+bit+2+flute+carbide) |
-| 60 degree V-bit, 1/4" shank, carbide (a 90 degree works too, lines come out wider) | 1 | grid, 0.5-1 mm deep | [search](https://www.amazon.com/s?k=60+degree+v+groove+router+bit+1%2F4+shank+carbide) |
-| Countersink bit for #8 screws (hand drill) | 1 | only for the optional filler's screws | [search](https://www.amazon.com/s?k=countersink+drill+bit+%238) |
-| **Work holding** | | | |
-| T-track hold-down clamp kit with 2-1/2" to 3" T-bolt studs (match YOUR track's bolt: 1/4-20 or 5/16-18) | 1 kit (8 clamps) | studs must be 3/4" longer than on a bare track | [search](https://www.amazon.com/s?k=t-track+hold+down+clamp+kit) |
-| 3/4" round bench dogs (aluminium or brass) or low-profile CNC dogs | 4-8 | dog holes are 0.755" through the 3/4" strip; for 20 mm dogs set DOG_D = 0.790 | [search](https://www.amazon.com/s?k=3%2F4+inch+bench+dogs) |
-| CNC hold-down clamp kit, 1/4"-20: slotted clamp bars, step blocks, studs, flange nuts (for the strip inserts) | 1 kit (4-6 clamps) | must be 1/4-20 to fit the strip inserts. Studs 2" to 4" (50-100 mm): work thickness + about 45 mm | [search](https://www.amazon.com/s?k=1%2F4-20+cnc+hold+down+clamp+kit+step+block) |
-| 1/4"-20 star knobs (through-hole or female) + flat washers | 6 | hand-tighten the clamps; snug is enough in MDF | [search](https://www.amazon.com/s?k=1%2F4-20+star+knob+female+thread) |
-| Roller stands (outfeed support for 8 ft sheets) | 2 | set to bed height | [search](https://www.amazon.com/s?k=roller+stand+adjustable) |
-| **Optional** | | | |
-| CNC low-profile clamps / cam clamps for 3/4" dog holes | 2-4 | push stock against the dogs | [search](https://www.amazon.com/s?k=3%2F4+dog+hole+cam+clamp) |
-| 1/4"-20 x 1-1/2" (38 mm) socket cap screws + 1/4" flat washers | 4 | for the shop-made cam clamps in the strip inserts (Clamps_Guide.pdf), or to bolt down a 12 mm sheet. Not longer. For an 18 mm sheet: 1-3/4" (44 mm), 9 or more | [search](https://www.amazon.com/s?k=1%2F4-20+x+1-1%2F2+socket+head+cap+screw) |
-| T-track stop blocks / flip stops | 2 |  | [search](https://www.amazon.com/s?k=t-track+stop+block) |
-| SLOT SPACER: 3/8" x 3/4" aluminium flat bar, 36" to 48" long (skip it if you have a 7th T-track) | 1 | stands on edge in a slot and sets the gap between strips (Step 13). Must slide into the slot opening: check with calipers. Or use 3/8" drill bits by the shank | [search](https://www.amazon.com/s?k=3%2F8+x+3%2F4+aluminum+flat+bar+36+inch) |
-| 1/2" MDF or plywood, 50" x 8-1/2" (filler behind the rear rail) | 1 | any offcut; leave it out if you don't need the support | [search](https://www.amazon.com/s?k=1%2F2+inch+mdf+project+panel) |
-| #8 x 1" flat-head wood screws (filler, by hand) | 6 | countersink flush | [search](https://www.amazon.com/s?k=%238+x+1+flat+head+wood+screws) |
-| Plastic brad nailer brads (Raptor-type) or #8 x 1-1/4 wood screws | 1 box | sheet hold-down in waste margins | [search](https://www.amazon.com/s?k=plastic+brad+nails) |
-| Shellac / sanding sealer | 1 can | seal MDF edges against humidity | [search](https://www.amazon.com/s?k=sanding+sealer) |
+*Affiliate disclosure: as an Amazon Associate I earn from qualifying purchases. Most links here are affiliate links; they cost you nothing extra.*
+
+Also needed: 2 sheets of 4 x 8 ft, 3/4" MDF. Buy those at a local store.
+
+| # | Item | Qty | Notes | Amazon |
+|---|---|---|---|---|
+| | **Hardware for the build** | | | |
+| 1 | 48" T-track, 3/4" wide x 3/8" high, 3/8" slot, for 1/4" T-bolts | 6 | measure yours before cutting the dados | [item used (6-pack)](https://link.amazon/B04QSCMSQ) |
+| 2 | 1/4"-20 FLANGED threaded inserts for soft wood, hex-drive (BASE) | 60 + spares | 60 in the base. Lip up to 11.5 mm across sits in a 12 mm recess; sold as 20 mm long, 19.8 mm measured (the holes go right through). 9.1 mm (23/64") hole | [item used (40-pack, buy 2)](https://link.amazon/B026wd0aD) |
+| 3 | 1/4"-20 FLUSH threaded inserts for soft wood, hex-drive, no lip, 13 mm (1/2") long or less (STRIPS) | 35 + 5 spare | 5 per strip, driven from the strip's underside. Same 9.1 mm (23/64") hole. No lip, or the strip won't sit flat | [item used (50-pack)](https://link.amazon/B00vCiCtv) |
+| 4 | Threaded insert installation tool 1/4-20 | 1 | keeps inserts square | [item used (kit)](https://link.amazon/B0gYP55Z5) |
+| 5 | 1/4"-20 x 5/8" LOW-HEAD socket cap screws (head about 2.7 mm high) | 100 | need 60; head up to 12.7 mm across fits the 13.5 mm counterbore. Standard socket heads also fit but halve the wear life | [search](https://www.amazon.com/s?k=1%2F4-20+x+5%2F8+low+head+socket+cap+screw) |
+| 6 | 3/8" x 1-1/2" steel dowel pins | 10-pack | datum square (4); for full sheets instead: edge stops (3) + end stops (2) + registration (2) | [search](https://www.amazon.com/s?k=3%2F8+x+1-1%2F2+dowel+pins) |
+| 7 | #8 x 5/8" pan-head wood screws (base to crossbeams, from underneath) | 20 | 4 per crossbeam. Sienci's spec is 3/4" long; 5/8" keeps the tip well below the skimmed base top | [item used (145-pack)](https://link.amazon/B00yCSn6t) |
+| 8 | 7/64" (3 mm) drill bit | 1 | pilot holes for the base screws, drilled from underneath through the crossbeam holes | [item used (20-pack)](https://link.amazon/B0el3L73d) |
+| 9 | Flat-head screws for the track (#6 x 3/8" or what fits your track's countersinks) | 1 box | must not exit the 3/4" base | [item used (100-pack)](https://link.amazon/B0aMTPkno) |
+| 10 | Wood glue | 1 small bottle | base seam | [item used](https://link.amazon/B01WVphm2) |
+| | **Bits (1/4" shank)** | | | |
+| 11 | Spoilboard surfacing bit, 1-1/2" (or 1"), 1/4" shank | 1 | surfaces the base once, then the strips and rail. Never run it above the max rpm marked on the bit | [item used](https://link.amazon/B0hTFifqE) |
+| 12 | 1/4" 2-flute UPCUT spiral end mill, solid carbide, centre-cutting, 1" cut length | 1 (+1 spare) | dados, every hole, datum square. Must be centre-cutting: the small holes are plunged. Measure its real diameter and enter it in VCarve | [search](https://www.amazon.com/s?k=1%2F4+inch+upcut+spiral+end+mill+2+flute+carbide+1+inch+cut+length) |
+| 13 | 1/4" COMPRESSION spiral bit, 2-flute carbide, 7/8" to 1" cut length (or a 1/4" downcut) | 1 | machine route only (Step 12M): cuts the strips out of the blank with clean top and bottom edges | [item used](https://link.amazon/B07atre4W) |
+| 14 | 60 degree V-bit, 1/4" shank, carbide (a 90 degree works too, lines come out wider) | 1 | grid, 0.5-1 mm deep | [item used](https://link.amazon/B0gROjrY9) |
+| 15 | Countersink bit for #8 screws (hand drill) | 1 | only for the optional filler's screws | [item used (set)](https://link.amazon/B04CIIh7P) |
+| | **Work holding** | | | |
+| 16 | T-track hold-down clamp kit with 2-1/2" to 3" T-bolt studs (match YOUR track's bolt: 1/4-20 or 5/16-18) | 1 kit (8 clamps) | studs must be 3/4" longer than on a bare track | [item used (2-pack, buy 4)](https://link.amazon/B09QxnuOI) |
+| 17 | 3/4" round bench dogs (aluminium or brass) or low-profile CNC dogs | 4-8 | dog holes are 0.755" through the 3/4" strip; for 20 mm dogs set DOG_D = 0.790 | [item used (6-pack)](https://link.amazon/B018vtDhA) |
+| 18 | CNC hold-down clamp kit, 1/4"-20: slotted clamp bars, step blocks, studs, flange nuts (for the strip inserts) | 1 kit (4-6 clamps) | must be 1/4-20 to fit the strip inserts. Studs 2" to 4" (50-100 mm): work thickness + about 45 mm | [search](https://link.amazon/B06V3iO66) |
+| 19 | 1/4"-20 star knobs (through-hole or female) + flat washers | 6 | hand-tighten the clamps; snug is enough in MDF | [item used (20-pack)](https://link.amazon/B0b0aOr1E) |
+| 20 | Roller stands (outfeed support for 8 ft sheets) | 2 | set to bed height | [item used (2-pack)](https://link.amazon/B0aVIChBI) |
+| | **Optional** | | | |
+| 21 | CNC low-profile clamps / cam clamps for 3/4" dog holes | 2-4 | push stock against the dogs | [search](https://link.amazon/B02QosD0e) |
+| 22 | 1/4"-20 x 1-1/2" (38 mm) socket cap screws + 1/4" flat washers | 4 | for the shop-made cam clamps in the strip inserts (Clamps_Guide.pdf), or to bolt down a 12 mm sheet. Not longer. For an 18 mm sheet: 1-3/4" (44 mm), 9 or more | [search](https://www.amazon.com/s?k=1%2F4-20+x+1-1%2F2+socket+head+cap+screw) |
+| 23 | T-track stop blocks / flip stops | 2 |  | [search](https://link.amazon/B09QgKG90) |
+| 24 | SLOT SPACER: 3/8" x 3/4" aluminium flat bar, 36" to 48" long (skip it if you have a 7th T-track) | 1 | stands on edge in a slot and sets the gap between strips (Step 13). Must slide into the slot opening: check with calipers. Or use 3/8" drill bits by the shank | [search](https://link.amazon/B0gP1p1Oa) |
+| 25 | 1/2" MDF or plywood, 50" x 8-1/2" (filler behind the rear rail) | 1 | any offcut; leave it out if you don't need the support | [search](https://link.amazon/B04SkO0yA) |
+| 26 | #8 x 1" flat-head wood screws (filler, by hand) | 6 | countersink flush | [search](https://link.amazon/B0iuL8F9a) |
+| 27 | Plastic brad nailer brads (Raptor-type) or #8 x 1-1/4 wood screws | 1 box | sheet hold-down in waste margins | [search](https://link.amazon/B0ip3IS1l) |
+| 28 | Shellac / sanding sealer | 1 can | seal MDF edges against humidity | [search](https://link.amazon/B07eFGSjp) |

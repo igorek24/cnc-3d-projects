@@ -1686,30 +1686,36 @@ def build_pdf(st):
     cov.append(f'<image x="{Mg}" y="250" width="{PW-2*Mg}" height="460" preserveAspectRatio="xMidYMid meet" href="data:image/png;base64,{M.b64(img)}"/>')
     y = 760
     for s in ["Sizes are written in millimetres, inches in brackets. All commands and VCarve settings are in mm.", "Green steps = BY HAND route.  Brown steps = MACHINE route.  Grey = both.",
-              "Making the G-code has its own chapter: pages G-code 1 to G-code 9.", "Background and every DXF layer: AltMill_Spoilboard.pdf and VCarve_Pro_setup.md."]:
+              "Making the G-code has its own chapter: pages G-code 1 to G-code 9.", "Blue numbers like [#4] are items in the shopping list on the last pages. Click one to open its product link.",
+              "Background and every DXF layer: AltMill_Spoilboard.pdf and VCarve_Pro_setup.md."]:
         for l in M.wrap(s, PW - 2 * Mg, 16): cov.append(T(Mg, y, l, 16)); y += 26
     pages = ["".join(cov)]
     ent = [(f"{num}  -  {title}" + ("" if tag == "BOTH" else f"   ({TAGT[tag]})"), i + 3, 0) for i, (tag, num, title, *_) in enumerate(st)]
     shop = M.shopping_svg(PW, PH, Mg)
-    ent.append(("Shopping list (Amazon search links)", len(st) + 3, 0))
+    ent.append(("Shopping list", len(st) + 3, 0))
     toc, links = M.contents_page(ent, PW, Mg, "Contents", dy=min(27, 850 / len(ent)), fs=15 if len(ent) < 33 else 12.5 if len(ent) < 50 else 11)
     pages.append(toc)
     def textblock(y, tag, need, do, tips):
-        b = []
+        b = []; lk = []
+        def TR(x, y, l, fs):
+            sv, k = M.ref_line(x, y, l, fs); lk.extend(k); return sv
+        need = M.add_refs(", ".join(need), set()); seen = set()
+        do = [M.add_refs(d, seen) for d in do]; tips = [M.add_refs(t, seen) for t in tips]
         if need:
             b.append(T(Mg, y, "You'll need:", 16, weight="bold")); y += 22
-            for l in M.wrap(", ".join(need), PW - 2 * Mg - 14, 15): b.append(T(Mg + 14, y, l, 15)); y += 20
+            for l in M.wrap(need, PW - 2 * Mg - 14, 15): b.append(TR(Mg + 14, y, l, 15)); y += 20
             y += 8
         for i, d in enumerate(do):
             b.append(f'<circle cx="{Mg+12}" cy="{y-6}" r="12" fill="{TAGC[tag]}"/>' + T(Mg + 12, y - 1, str(i + 1), 14, "middle", "bold", "#fff"))
-            for l in M.wrap(d, PW - 2 * Mg - 34, 16): b.append(T(Mg + 34, y, l, 16)); y += 22
+            for l in M.wrap(d, PW - 2 * Mg - 34, 16): b.append(TR(Mg + 34, y, l, 16)); y += 22
             y += 8
         for tip in tips:
             ls = M.wrap("TIP: " + tip, PW - 2 * Mg - 24, 15)
             b.append(R(Mg, y - 16, PW - 2 * Mg, 22 * len(ls) + 12, "#fff7d6", "#e0c060", 1, 'rx="6"'))
-            for l in ls: b.append(T(Mg + 12, y + 2, l, 15)); y += 22
+            for l in ls: b.append(TR(Mg + 12, y + 2, l, 15)); y += 22
             y += 16
-        return b, y - 16
+        return b, y - 16, lk
+    ref_links = []
     for tag, num, title, img, need, do, tips in st:
         head = f"{num}  -  {title}"
         hs = min(26, 26 * (PW - 2 * Mg) / M.text_w(head, 26, True))
@@ -1723,7 +1729,8 @@ def build_pdf(st):
             if ih < min(230, h * (PW - 2 * Mg) / w * 0.75): print(f"SMALL PICTURE {num}: {iw:.0f} x {ih:.0f}")
             b.append(f'<image x="{(PW-iw)/2:.0f}" y="90" width="{iw:.0f}" height="{ih:.0f}" href="data:image/png;base64,{M.b64(img)}"/>')
             y = 90 + ih + 36
-        body, end = textblock(y, tag, need, do, tips); b += body
+        body, end, lk = textblock(y, tag, need, do, tips); b += body
+        ref_links += [(len(pages) + 1, r, u) for r, u in lk]
         if end > PH - 44: print(f"OVERFLOW {num}: text ends {end - (PH - 44):.0f} px too low")
         b.append(T(PW - Mg, PH - 24, "AltMill spoilboard build guide", 10, "end", fill="#888"))
         pages.append("".join(b))
@@ -1738,7 +1745,7 @@ def build_pdf(st):
     out = os.path.join(HERE, "docs", "Build_Guide.pdf")
     subprocess.run(["rsvg-convert", "-f", "pdf", "-o", out] + files, check=True)
     for f in files: os.remove(f)
-    M.add_menu(out, [("Cover", 1), ("Contents", 2)] + [(t, pg) for t, pg, _ in ent], [(2, r, pg) for r, pg in links] + url_links)
+    M.add_menu(out, [("Cover", 1), ("Contents", 2)] + [(t, pg) for t, pg, _ in ent], [(2, r, pg) for r, pg in links] + ref_links + url_links)
     return out
 
 def build_md(st):
@@ -1748,11 +1755,13 @@ def build_md(st):
     for tag, num, title, img, need, do, tips in st:
         o += [f"## {num} - {title}" + ("" if tag == "BOTH" else f"  ({TAGT[tag]})"), ""]
         if img: o += [f"![{title}]({os.path.relpath(img, os.path.join(HERE, 'docs'))})", ""]
-        if need: o += [f"**You'll need:** {', '.join(need)}", ""]
+        seen = set()
+        do = [M.add_refs(d, seen, md=True) for d in do]; tips = [M.add_refs(t, seen, md=True) for t in tips]
+        if need: o += [f"**You'll need:** {M.add_refs(', '.join(need), set(), md=True)}", ""]
         o += [f"{i+1}. {d}" for i, d in enumerate(do)] + [""]
         o += [f"> **Tip:** {t}" for t in tips] + ([""] if tips else [])
-    o += ["## Shopping list", "", M.ON_HAND, "", "| Item | Qty | Notes | Amazon |", "|---|---|---|---|"]
-    o += [f"| **{it}** | | | |" if q is None else f"| {it} | {q} | {n} | [search]({M.amz(s)}) |" for it, q, n, s in M.SHOP]
+    o += ["## Shopping list", "", M.LINK_NOTE, "", M.ON_HAND, "", "| # | Item | Qty | Notes | Amazon |", "|---|---|---|---|---|"]
+    o += [f"| | **{it}** | | | |" if q is None else f"| {M.ITEM_NO[s]} | {it} | {q} | {n} | {M.buy(s)} |" for it, q, n, s in M.SHOP]
     open(os.path.join(HERE, "docs", "Build_Guide.md"), "w").write("\n".join(o) + "\n")
 
 if __name__ == "__main__":

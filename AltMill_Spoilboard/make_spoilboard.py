@@ -862,7 +862,8 @@ def vcarve_md():
 def H(t): return (t, None, None, None)       # heading row in the shopping list
 SHOP = [
  H("Hardware for the build"),
- ("1/4\"-20 FLANGED threaded inserts for soft wood, hex-drive (BASE)", "60 + spares", f"{sum(len(v) for v in inserts.values())} in the base. Lip up to {INSERT_FLANGE_D*25.4 - 0.5:.1f} mm across sits in a {INSERT_FLANGE_D*25.4:g} mm recess; up to {INSERT_LEN*25.4:.1f} mm long (the holes go right through). {INSERT_D*25.4:.1f} mm (23/64\") hole", "1/4-20 flanged threaded insert wood hex drive"),
+ ("48\" T-track, 3/4\" wide x 3/8\" high, 3/8\" slot, for 1/4\" T-bolts", str(N_TRACKS), "measure yours before cutting the dados", "48 inch t-track aluminum"),
+ ("1/4\"-20 FLANGED threaded inserts for soft wood, hex-drive (BASE)", "60 + spares", f"{sum(len(v) for v in inserts.values())} in the base. Lip up to {INSERT_FLANGE_D*25.4 - 0.5:.1f} mm across sits in a {INSERT_FLANGE_D*25.4:g} mm recess; sold as 20 mm long, {INSERT_LEN*25.4:.1f} mm measured (the holes go right through). {INSERT_D*25.4:.1f} mm (23/64\") hole", "1/4-20 flanged threaded insert wood hex drive"),
  ("1/4\"-20 FLUSH threaded inserts for soft wood, hex-drive, no lip, 13 mm (1/2\") long or less (STRIPS)", f"{len(holds)} + 5 spare", f"5 per strip, driven from the strip's underside. Same {INSERT_D*25.4:.1f} mm (23/64\") hole. No lip, or the strip won't sit flat", "1/4-20 threaded insert wood hex drive 1/2 inch"),
  ("Threaded insert installation tool 1/4-20", "1", "keeps inserts square", "threaded insert installation tool 1/4-20"),
  ("1/4\"-20 x 5/8\" LOW-HEAD socket cap screws (head about 2.7 mm high)", "100", f"need {sum(len(v) for v in inserts.values())}; head up to {(CBORE_D*25.4 - 0.8):.1f} mm across fits the {CBORE_D*25.4:.1f} mm counterbore. Standard socket heads also fit but halve the wear life", "1/4-20 x 5/8 low head socket cap screw"),
@@ -871,7 +872,8 @@ SHOP = [
  ("7/64\" (3 mm) drill bit", "1", "pilot holes for the base screws, drilled from underneath through the crossbeam holes", "7/64 inch drill bit"),
  ("Flat-head screws for the track (#6 x 3/8\" or what fits your track's countersinks)", "1 box", "must not exit the 3/4\" base", "#6 x 3/8 flat head wood screws"),
  ("Wood glue", "1 small bottle", "base seam", "wood glue"),
- H("Bits (1/4\" shank; your 1\" and 1-1/2\" surfacing bits cover the surfacing)"),
+ H("Bits (1/4\" shank)"),
+ ("Spoilboard surfacing bit, 1-1/2\" (or 1\"), 1/4\" shank", "1", "surfaces the base once, then the strips and rail. Never run it above the max rpm marked on the bit", "spoilboard surfacing router bit 1-1/2 inch 1/4 shank"),
  ("1/4\" 2-flute UPCUT spiral end mill, solid carbide, centre-cutting, 1\" cut length", "1 (+1 spare)", "dados, every hole, datum square. Must be centre-cutting: the small holes are plunged. Measure its real diameter and enter it in VCarve", "1/4 inch upcut spiral end mill 2 flute carbide 1 inch cut length"),
  ("1/4\" COMPRESSION spiral bit, 2-flute carbide, 7/8\" to 1\" cut length (or a 1/4\" downcut)", "1", "machine route only (Step 12M): cuts the strips out of the blank with clean top and bottom edges", "1/4 inch compression spiral router bit 2 flute carbide"),
  ("60 degree V-bit, 1/4\" shank, carbide (a 90 degree works too, lines come out wider)", "1", "grid, 0.5-1 mm deep", "60 degree v groove router bit 1/4 shank carbide"),
@@ -893,7 +895,7 @@ SHOP = [
  ("Shellac / sanding sealer", "1 can", "seal MDF edges against humidity", "sanding sealer"),
 ]
 AMAZON = [r for r in SHOP if r[1] is not None]
-ON_HAND = "Already on hand: 2 x 4x8 sheets of 3/4\" MDF, 6 x 48\" T-track, 1\" and 1-1/2\" surfacing bits."
+ON_HAND = "Also needed: 2 sheets of 4 x 8 ft, 3/4\" MDF. Buy those at a local store."
 
 # ---- small pictures for the shopping list (72 x 56 box each), keyed by the item's search text
 def _thr(x0, x1, y0, y1, n, col="#555", slant=3):
@@ -932,6 +934,7 @@ ICONS = {
  "t-track stop block": lambda: _r(6, 40, 60, 10, BLUE) + _r(24, 20, 24, 20, "#c0392b", rx=2) + _c(36, 14, 7, DARK),
  "3/8 x 3/4 aluminum flat bar 36 inch": lambda: _p([(6, 40), (56, 14), (66, 18), (16, 44)], "#b8c2cc") + _p([(16, 44), (66, 18), (66, 26), (16, 52)], "#8a96a3") + _p([(6, 40), (16, 44), (16, 52), (6, 48)], "#6b7681"),
  "48 inch t-track aluminum": lambda: _p([(8, 44), (14, 28), (20, 28), (20, 31), (17, 31), (13, 41), (41, 41), (45, 31), (42, 31), (42, 28), (48, 28), (42, 44)], BLUE) + _p([(14, 28), (36, 10), (70, 10), (48, 28)], "#7fa3d6") + '<line x1="20" y1="28" x2="42" y2="10" stroke="#222"/><line x1="42" y1="28" x2="64" y2="10" stroke="#222"/>',
+ "spoilboard surfacing router bit 1-1/2 inch 1/4 shank": lambda: _bit(_r(14, 25, 44, 12, CARB) + _r(12, 33, 10, 8, "#666") + _r(50, 33, 10, 8, "#666")),
  "1/2 inch mdf project panel": lambda: _p([(6, 36), (26, 14), (68, 14), (48, 36)], WOOD) + _p([(6, 36), (48, 36), (48, 42), (6, 42)], "#b8916a") + _p([(48, 36), (68, 14), (68, 20), (48, 42)], "#a57f58"),
  "plastic brad nails": lambda: "".join(_r(14 + 5 * i, 12, 4, 34, "#e9e2c8", "#8a8366") for i in range(9)) + _r(13, 10, 46, 5, "#cfc7a6", "#8a8366"),
  "sanding sealer": lambda: _r(18, 14, 36, 38, "#b9c4cf", rx=3) + f'<ellipse cx="36" cy="14" rx="18" ry="5" fill="#dfe5ea" stroke="#222" stroke-width="1.2"/>' + _r(21, 26, 30, 14, "#f6f1dd", "#888"),
@@ -944,21 +947,107 @@ def amz(s):
     import urllib.parse
     return "https://www.amazon.com/s?k=" + urllib.parse.quote_plus(s)
 
+# Affiliate links for the MARKDOWN pages only (the PDFs keep plain searches: Amazon doesn't allow affiliate links in
+# offline documents). Keyed by the item's search text: (link, label). Items not listed here get a plain search link.
+LINKS = {
+ "1/4-20 flanged threaded insert wood hex drive": ("B026wd0aD", "item used (40-pack, buy 2)"),
+ "1/4-20 threaded insert wood hex drive 1/2 inch": ("B00vCiCtv", "item used (50-pack)"),
+ "threaded insert installation tool 1/4-20": ("B0gYP55Z5", "item used (kit)"),
+ "#8 x 5/8 wood screws pan head": ("B00yCSn6t", "item used (145-pack)"),
+ "7/64 inch drill bit": ("B0el3L73d", "item used (20-pack)"),
+ "#6 x 3/8 flat head wood screws": ("B0aMTPkno", "item used (100-pack)"),
+ "wood glue": ("B01WVphm2", "item used"),
+ "1/4 inch compression spiral router bit 2 flute carbide": ("B07atre4W", "item used"),
+ "60 degree v groove router bit 1/4 shank carbide": ("B0gROjrY9", "item used"),
+ "countersink drill bit #8": ("B04CIIh7P", "item used (set)"),
+ "t-track hold down clamp kit": ("B09QxnuOI", "item used (2-pack, buy 4)"),
+ "3/4 inch bench dogs": ("B018vtDhA", "item used (6-pack)"),
+ "1/4-20 cnc hold down clamp kit step block": ("B06V3iO66", "search"),
+ "1/4-20 star knob female thread": ("B0b0aOr1E", "item used (20-pack)"),
+ "roller stand adjustable": ("B0aVIChBI", "item used (2-pack)"),
+ "3/4 dog hole cam clamp": ("B02QosD0e", "search"),
+ "t-track stop block": ("B09QgKG90", "search"),
+ "3/8 x 3/4 aluminum flat bar 36 inch": ("B0gP1p1Oa", "search"),
+ "1/2 inch mdf project panel": ("B04SkO0yA", "search"),
+ "#8 x 1 flat head wood screws": ("B0iuL8F9a", "search"),
+ "plastic brad nails": ("B0ip3IS1l", "search"),
+ "sanding sealer": ("B07eFGSjp", "search"),
+ "48 inch t-track aluminum": ("B04QSCMSQ", "item used (6-pack)"),
+ "spoilboard surfacing router bit 1-1/2 inch 1/4 shank": ("B0hTFifqE", "item used"),
+}
+LINK_NOTE = ("\"Item used\" links open the product used for this build. \"Search\" links open an Amazon search: pick a well-reviewed listing that matches the description and size. "
+             "Check the size on the page before you buy, because listings change.\n\n"
+             "*Affiliate disclosure: as an Amazon Associate I earn from qualifying purchases. Most links here are affiliate links; they cost you nothing extra.*")
+def buy_url(s): return f"https://link.amazon/{LINKS[s][0]}" if s in LINKS else amz(s)
+def buy(s): return f"[{LINKS[s][1] if s in LINKS else 'search'}]({buy_url(s)})"
+
+# ---- item numbers and the clickable [#n] references in the instructions
+ITEM_NO = {r[3]: i + 1 for i, r in enumerate(r for r in SHOP if r[1] is not None)}
+LIST_URL = "https://github.com/igorek24/cnc-3d-projects/blob/main/AltMill_Spoilboard/docs/Shopping_List.md"
+REF_RULES = [   # (pattern, item's search text); the first mention of each item in a block of text gets the reference
+ (r"#8 x 5/8\"(?: pan-head or truss-head)?(?: wood)?(?: screws?)?|\bbase screws?\b", "#8 x 5/8 wood screws pan head"),
+ (r"3 mm \(7/64\"\)(?: drill bit| pilot holes?)?", "7/64 inch drill bit"),
+ (r"#6 x 3/8\"(?: flat-head screws)?", "#6 x 3/8 flat head wood screws"),
+ (r"\bwood glue\b", "wood glue"),
+ (r"\bflanged inserts?\b|\bbase inserts?\b", "1/4-20 flanged threaded insert wood hex drive"),
+ (r"\bflush 1/4-20 inserts?\b|\b(?:strip|clamp) inserts?\b", "1/4-20 threaded insert wood hex drive 1/2 inch"),
+ (r"\binsert tool\b", "threaded insert installation tool 1/4-20"),
+ (r"\blow-head (?:socket )?(?:cap )?screws?\b", "1/4-20 x 5/8 low head socket cap screw"),
+ (r"\bdowel pins?\b", "3/8 x 1-1/2 dowel pins"),
+ (r"\bsurfacing bits?\b", "spoilboard surfacing router bit 1-1/2 inch 1/4 shank"),
+ (r"1/4\" (?:centre-cutting )?end mill\b", "1/4 inch upcut spiral end mill 2 flute carbide 1 inch cut length"),
+ (r"\bcompression (?:or downcut )?bit\b", "1/4 inch compression spiral router bit 2 flute carbide"),
+ (r"\b(?:60 degree )?V-bit\b", "60 degree v groove router bit 1/4 shank carbide"),
+ (r"\bT-track clamps?\b", "t-track hold down clamp kit"),
+ (r"\bbench dogs?\b", "3/4 inch bench dogs"),
+ (r"\bstep blocks?\b", "1/4-20 cnc hold down clamp kit step block"),
+ (r"\bstar knobs?\b|\bstuds \+ knobs\b", "1/4-20 star knob female thread"),
+ (r"\broller stands?\b", "roller stand adjustable"),
+ (r"\bslot spacer\b", "3/8 x 3/4 aluminum flat bar 36 inch"),
+ (r"\bfiller\b", "1/2 inch mdf project panel"),
+ (r"\bplastic brads?\b", "plastic brad nails"),
+ (r"\bshellac\b", "sanding sealer"),
+ (r"(?<!7th )\bT-tracks?\b(?! (?:clamp|hold|stop|spoil|slot))", "48 inch t-track aluminum"),
+]
+def add_refs(t, seen, md=False):
+    """put [#n] after the first mention of each shopping item; seen = items already referenced in this block"""
+    import re
+    hits = []
+    for pat, key in REF_RULES:
+        if key in seen: continue
+        for m in re.finditer(pat, t, re.I):
+            if any(a < m.end() and m.start() < b for a, b, _ in hits): continue
+            hits.append((m.start(), m.end(), key)); seen.add(key); break
+    for a, b, key in sorted(hits, reverse=True):
+        n = ITEM_NO[key]; u = buy_url(key)
+        t = t[:b] + (f" [[#{n}]]({u})" if md else f" [#{n}]") + t[b:]
+    return t
+def ref_line(x, y, line, fs, weight="normal", fill="#222"):
+    """one line of text with its [#n] parts in blue: (svg, [((x0, y0, x1, y1), url)])"""
+    import re
+    out, links, cx = [], [], x
+    for part in re.split(r"(\[#\d+\])", line):
+        if not part: continue
+        m = re.fullmatch(r"\[#(\d+)\]", part); w = text_w(part, fs, weight == "bold")
+        if m: links.append(((cx - 1, y - fs, cx + w + 1, y + fs * 0.3), f"{LIST_URL}#item-{m[1]}"))
+        out.append(f'<tspan fill="#1f4e99">{esc(part)}</tspan>' if m else esc(part)); cx += w
+    return f'<text x="{x}" y="{y:.1f}" font-size="{fs}" font-weight="{weight}" fill="{fill}" xml:space="preserve">{"".join(out)}</text>', links
+
 def shopping_md():
     o = ["# Shopping list - AltMill spoilboard", "",
-         "Each link opens an Amazon search for the item, not one fixed product: sellers and stock change, so pick a well-reviewed listing that matches the description and size.", "",
-         ON_HAND, "", "| Got it | Item | Qty | Notes | Amazon |", "|---|---|---|---|---|"]
-    o += [f"| | **{it}** | | | |" if q is None else f"| [ ] | {it} | {q} | {n} | [search]({amz(s)}) |" for it, q, n, s in SHOP]
+         LINK_NOTE, "",
+         ON_HAND, "", "| # | Got it | Item | Qty | Notes | Amazon |", "|---|---|---|---|---|---|"]
+    o += [f"| | | **{it}** | | | |" if q is None else f"| <a id=\"item-{ITEM_NO[s]}\"></a>{ITEM_NO[s]} | [ ] | {it} | {q} | {n} | {buy(s)} |" for it, q, n, s in SHOP]
     return "\n".join(o) + "\n"
 
 def shopping_svg(PW, PH, M, title="Shopping list"):
-    """pages of the shopping list: [(svg body, [((x0, y0, x1, y1), url)])] - every blue line is a clickable Amazon search"""
+    """pages of the shopping list: [(svg body, [((x0, y0, x1, y1), url)])] - a link to the online list and an Amazon search per item"""
     out = []; b = []; links = []
     def head(cont):
         nonlocal b, links, y
         b = [f'<text x="{M}" y="{M+34}" font-size="24" font-weight="bold">{title}{" (continued)" if cont else ""}</text>']; links = []; y = M + 62
         if not cont:
-            for l in wrap("Each blue line opens an Amazon search for that item (not one fixed product: sellers and stock change). Pick a well-reviewed listing that matches the description. The small pictures are sketches of what to look for, not to scale. " + ON_HAND, PW - 2 * M, 12):
+            for l in wrap("The numbers match the blue [#n] references in the instructions. Product link opens the item in the online shopping list, which has the products used for this build (some are affiliate links). Amazon search opens a plain search. The small pictures are sketches, not to scale. " + ON_HAND, PW - 2 * M, 12):
                 b.append(f'<text x="{M}" y="{y}" font-size="12" fill="#555">{esc(l)}</text>'); y += 17
             y += 10
     y = 0; head(False)
@@ -967,6 +1056,7 @@ def shopping_svg(PW, PH, M, title="Shopping list"):
             if y + 120 > PH - M - 30: out.append(("".join(b), links)); head(True)
             y += 6; b.append(f'<rect x="{M}" y="{y-16}" width="{PW-2*M}" height="22" fill="#e8eef7"/><text x="{M+6}" y="{y}" font-size="13.5" font-weight="bold" fill="#1f3a66">{esc(it)}</text>'); y += 28
             continue
+        no = ITEM_NO[s]; it = f"#{no}  {it}"
         il = wrap(it, PW - 2 * M - 106, 14.5, True); nl = wrap(f"Qty: {q}" + (f"  -  {n}" if n else ""), PW - 2 * M - 106, 12)
         need = max(20 * len(il) + 16 * len(nl) + 20, 59)
         if y + need - 20 > PH - M - 24: out.append(("".join(b), links)); head(True)
@@ -977,8 +1067,10 @@ def shopping_svg(PW, PH, M, title="Shopping list"):
         y -= 3
         for l in nl: b.append(f'<text x="{tx}" y="{y}" font-size="12" fill="#444">{esc(l)}</text>'); y += 16
         t = f'Amazon search: "{s}"'
-        b.append(f'<text x="{tx}" y="{y+1}" font-size="12" fill="#1f4e99" text-decoration="underline">{esc(t)}</text>')
-        links.append(((tx, y - 11, tx + 7.2 * len(t), y + 5), amz(s)))
+        sx = tx + 100
+        for px, tt, uu in ((tx, "Product link", f"{LIST_URL}#item-{no}"), (sx, t, amz(s))):
+            b.append(f'<text x="{px}" y="{y+1}" font-size="12" fill="#1f4e99" text-decoration="underline">{esc(tt)}</text>')
+            links.append(((px, y - 11, px + text_w(tt, 12) + 2, y + 5), uu))
         y = max(y + 20, y0 + 59)
     out.append(("".join(b), links))
     return out
@@ -986,12 +1078,15 @@ def shopping_svg(PW, PH, M, title="Shopping list"):
 def write_docs(spares, check_lines):
     C = content(spares)
     md = []
+    seen = set()
     for kind, t in C:
+        if kind[0] == "h": seen = set()
+        else: t = add_refs(t, seen, md=True)
         md.append({"h1": "# ", "h2": "\n## ", "h3": "\n### ", "p": "\n", "li": "- "}[kind] + t)
         if kind == "h1": md.append("\n![Finished spoilboard on the AltMill: seven MDF strips with an engraved grid, six T-tracks between them and the datum square at the front left](images/altmill-t-track-spoilboard.jpg)")   # photo of the finished build
-    md.append("\n## Material list (Amazon search links - pick any well-reviewed seller)\n")
-    md.append("| Item | Qty | Notes | Link |\n|---|---|---|---|")
-    for it, q, n, s in SHOP: md.append(f"| **{it}** | | | |" if q is None else f"| {it} | {q} | {n} | [search]({amz(s)}) |")
+    md.append("\n## Material list\n\n" + LINK_NOTE + "\n")
+    md.append("| # | Item | Qty | Notes | Link |\n|---|---|---|---|---|")
+    for it, q, n, s in SHOP: md.append(f"| | **{it}** | | | |" if q is None else f"| {ITEM_NO[s]} | {it} | {q} | {n} | {buy(s)} |")
     md.append("\n" + ON_HAND + " A printable checklist is in docs/Shopping_List.md.\n")
     open(os.path.join(HERE, "docs", "Shopping_List.md"), "w").write(shopping_md())
     md.append("## Files\n")
@@ -1007,7 +1102,7 @@ def write_docs(spares, check_lines):
                  ("docs/Workspaces_Guide.pdf", "G54 to G57 explained; page 1 is a quick reference to print (run make_workspaces.py)"),
                  ("docs/Clamps_Guide.pdf, dxf/*/06_CLAMPS_*.dxf, cad/Cam_Clamp_print.stl", "shop-made clamps: 4 cam clamps, 4 clamp bars, 2 wedge pairs, packers; the cam also as a 3D print (run make_clamps.py)"),
                  ("dxf/*/07_SHEET_4x4_BOLT_HOLES_*.dxf", "bolt places over the clamp inserts for holding down a (warped) full 4 x 4 ft sheet; origin = datum, G54"),
-                 ("docs/Shopping_List.md", "shopping checklist with an Amazon search link per item (also the last pages of both PDFs)"),
+                 ("docs/Shopping_List.md", "shopping checklist with an Amazon link per item (the last pages of both PDFs have plain search links)"),
                  ("docs/cut_list.csv, docs/hole_table.csv", "cut list and every hole coordinate")]:
         md.append(f"- `{f}`: {d}")
     md.append("\n## Generator self-check\n\n```\n" + "\n".join(check_lines) + "\n```\n")
@@ -1094,7 +1189,7 @@ def contents_page(entries, PW, M, title="Contents", first_y=150, dy=25, fs=15):
 def pdf(C, images):
     PW, PH, M = 816, 1056, 56
     pages, cur, y = [], [], M
-    marks = []
+    marks = []; ref_links = []; seen = set()
     def newpage():
         nonlocal cur, y
         if cur: pages.append(cur)
@@ -1102,6 +1197,8 @@ def pdf(C, images):
     style = {"h1": (24, "bold", 14), "h2": (17, "bold", 10), "h3": (14, "bold", 6), "p": (11.5, "normal", 6), "li": (11.5, "normal", 3)}
     for kind, t in C:
         fs, fw, gap = style[kind]
+        if kind[0] == "h": seen = set()
+        else: t = add_refs(t, seen)
         lines = wrap(t, PW - 2 * M - (18 if kind == "li" else 0), fs, fw == "bold")
         need = len(lines) * fs * 1.35 + gap * 2
         if y + need > PH - M or (kind in ("h2", "h3") and y + need + 130 > PH - M): newpage()
@@ -1111,12 +1208,12 @@ def pdf(C, images):
             y += fs * 1.35
             xx = M + (18 if kind == "li" else 0)
             if kind == "li" and i == 0: cur.append(f'<text x="{M+4}" y="{y:.1f}" font-size="{fs}">&#8226;</text>')
-            cur.append(f'<text x="{xx}" y="{y:.1f}" font-size="{fs}" font-weight="{fw}">{esc(l)}</text>')
+            sv, lk = ref_line(xx, y, l, fs, fw, "#000"); cur.append(sv); ref_links += [(len(pages) + 2, r, u) for r, u in lk]
         y += gap
     # shopping list pages (clickable Amazon searches)
     newpage()
     marks.append(("Shopping list", len(pages) + 2)); url_links = []
-    for body, lk in shopping_svg(PW, PH, M, "Shopping list (Amazon search links)"):
+    for body, lk in shopping_svg(PW, PH, M, "Shopping list"):
         url_links += [(len(pages) + 2, r, u) for r, u in lk]; pages.append([body])
     marks += [("Drawing: " + title.split(" - ")[0].split(" (")[0], len(pages) + 2 + i) for i, (img, title) in enumerate(images)]
     toc, links = contents_page([(t, pg, 0) for t, pg in marks], PW, M, "AltMill MK2 4x4 spoilboard - contents", dy=24, fs=13)
@@ -1137,7 +1234,7 @@ def pdf(C, images):
     out = os.path.join(HERE, "docs", "AltMill_Spoilboard.pdf")
     subprocess.run(["rsvg-convert", "-f", "pdf", "-o", out] + files, check=True)
     for f in files: os.remove(f)
-    add_menu(out, [("Contents", 1)] + marks, [(1, r, pg) for r, pg in links] + url_links)
+    add_menu(out, [("Contents", 1)] + marks, [(1, r, pg) for r, pg in links] + ref_links + url_links)
     return out
 
 if __name__ == "__main__":
