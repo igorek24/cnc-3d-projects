@@ -1,0 +1,6 @@
+# CAD lock and backup files
+.~*.lock
+*.sc.bak
+
+__pycache__/
+*.pyc

@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="320" font-family="DejaVu Sans"><rect width="100%" height="100%" fill="#fff"/>
+<text x="20" y="32" font-size="22" font-weight="bold">Section through one T-track (seen from the front, to scale)</text>
+<path d="M45.0,230 L955.0,230 L955.0,176.39763779527559 L526.6,176.39763779527559 L526.6,202.64763779527559 L473.4,202.64763779527559 L473.4,176.39763779527559 L45.0,176.39763779527559 Z" fill="#b8916a" stroke="#5a4029" stroke-width="2"/>
+<polygon points="473.8,202.6 526.2,202.6 526.2,176.4 513.1,176.4 513.1,180.6 522.0,180.6 522.0,198.4 477.9,198.4 477.9,180.6 486.9,180.6 486.9,176.4 473.8,176.4" fill="#9aa4ad" stroke="#333" stroke-width="1.5"/>
+<rect x="45.0" y="122.79527559055119" width="441.875" height="53.60236220472441" fill="#d9b98f" stroke="#7a5a3a" stroke-width="2"/>
+<rect x="513.125" y="122.79527559055119" width="441.875" height="53.60236220472441" fill="#d9b98f" stroke="#7a5a3a" stroke-width="2"/>
+<text x="52.0" y="155.5964566929134" font-size="16">top strip (sacrificial, replaceable)</text>
+<text x="584.0" y="209.1988188976378" font-size="16">base layer (permanent)</text>
+<text x="500.0" y="108.79527559055119" font-size="15" text-anchor="middle">slot gap = track opening 9.5 mm</text>
+<text x="52.0" y="270" font-size="15">Track sits flush in a 19.3 x 9.5 mm groove. The strips overlap each flange by 4.8 mm and hold it down.</text>
+<text x="52.0" y="292" font-size="15">T-bolt studs must be 19 mm longer than on a bare track (use 65 to 75 mm, 2-1/2" to 3" studs).</text>
+</svg>
