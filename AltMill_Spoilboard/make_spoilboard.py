@@ -988,6 +988,7 @@ def write_docs(spares, check_lines):
     md = []
     for kind, t in C:
         md.append({"h1": "# ", "h2": "\n## ", "h3": "\n### ", "p": "\n", "li": "- "}[kind] + t)
+        if kind == "h1": md.append("\n![Finished spoilboard on the AltMill: seven MDF strips with an engraved grid, six T-tracks between them and the datum square at the front left](images/altmill-t-track-spoilboard.jpg)")   # photo of the finished build
     md.append("\n## Material list (Amazon search links - pick any well-reviewed seller)\n")
     md.append("| Item | Qty | Notes | Link |\n|---|---|---|---|")
     for it, q, n, s in SHOP: md.append(f"| **{it}** | | | |" if q is None else f"| {it} | {q} | {n} | [search]({amz(s)}) |")

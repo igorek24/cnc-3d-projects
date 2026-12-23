@@ -1,5 +1,7 @@
 # AltMill MK2 4x4 - Two-Layer T-Track Spoilboard
 
+![Finished spoilboard on the AltMill: seven MDF strips with an engraved grid, six T-tracks between them and the datum square at the front left](images/altmill-t-track-spoilboard.jpg)
+
 A permanent MDF base layer with six T-tracks set flush in dados, covered by seven replaceable top strips and a narrow rear rail. Only the tracks' slot openings stay exposed. Every hole, dado and the grid is machined by the AltMill itself, so the strips always land in the same place. Sizes are given in millimetres with inches in brackets. The DXF files come in both units (dxf/inch and dxf/mm).
 
 ## Verified specs
