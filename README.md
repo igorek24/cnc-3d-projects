@@ -5,7 +5,7 @@ CNC and 3D printing projects, one folder each.
 | Project | Description |
 |---|---|
 | [AltMill_Spoilboard](AltMill_Spoilboard/) | Two-layer T-track spoilboard for the Sienci AltMill MK2 4x4: parametric Python generator, CAD, DXF, G-code and build guides |
-| [Touch_Plate_ER20_Holder](Touch_Plate_ER20_Holder/) | 3D-printed front-rail holder for the Sienci AutoZero touch plate, its magnetic probe wire and four ER20 collets. Not test-printed yet |
+| [AutoZero_Touch_Plate_ER20_Holder](AutoZero_Touch_Plate_ER20_Holder/) | 3D-printed front-rail holder for the Sienci AutoZero touch plate, its magnetic probe wire and four ER20 collets. Not test-printed yet |
 
 [![Finished spoilboard on the AltMill: seven MDF strips with an engraved grid, six T-tracks between them and the datum square at the front left](AltMill_Spoilboard/images/altmill-t-track-spoilboard.jpg)](AltMill_Spoilboard/)
 

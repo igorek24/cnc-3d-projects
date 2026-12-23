@@ -1,4 +1,4 @@
-# Touch Plate and ER20 Collet Holder
+# AutoZero Touch Plate and ER20 Collet Holder
 
 Holds a CNC touch plate, its magnetic probe wire and four ER20 collets on the front rail of the machine. It is one printed part, held by two M6 bolts and twist-in T-nuts. Designed for the Sienci AutoZero touch plate on an AltMill, but unofficial: not made, endorsed or checked by Sienci Labs.
 
@@ -36,7 +36,7 @@ The AltMill MK2 manual uses M6 twist-in T-nuts and M6 button head screws in the 
 
 ## Print
 
-**Ready to print on a Bambu Lab X2D:** `Touch_Plate_ER20_Holder_X2D_ABS-GF.gcode.3mf`. ABS-GF, 0.4 mm hardened nozzle, about 6 hours and 147 g. The pause for the magnet is already in it. The printer shows no preview picture.
+**Ready to print on a Bambu Lab X2D:** `AutoZero_Touch_Plate_ER20_Holder_X2D_ABS-GF.gcode.3mf`. ABS-GF, 0.4 mm hardened nozzle, about 6 hours and 147 g. The pause for the magnet is already in it. The printer shows no preview picture.
 
 **Any other printer:** slice the `.3mf` or `.stl` yourself:
 
@@ -65,10 +65,10 @@ The magnet sits behind 0.9 mm of plastic, so it holds the wire more gently than 
 
 ## Files
 
-- `Touch_Plate_ER20_Holder_X2D_ABS-GF.gcode.3mf`: sliced for the X2D, with the magnet pause
-- `Touch_Plate_ER20_Holder_X2D_ABS-GF.3mf`: the same as an unsliced Bambu Studio project, pause included
-- `Touch_Plate_ER20_Holder.3mf`, `.stl`: plain model for other slicers. **No pause in these: add it yourself**
-- `Touch_Plate_ER20_Holder.step`: for editing in CAD
+- `AutoZero_Touch_Plate_ER20_Holder_X2D_ABS-GF.gcode.3mf`: sliced for the X2D, with the magnet pause
+- `AutoZero_Touch_Plate_ER20_Holder_X2D_ABS-GF.3mf`: the same as an unsliced Bambu Studio project, pause included
+- `AutoZero_Touch_Plate_ER20_Holder.3mf`, `.stl`: plain model for other slicers. **No pause in these: add it yourself**
+- `AutoZero_Touch_Plate_ER20_Holder.step`: for editing in CAD
 
 ## Credit
 
